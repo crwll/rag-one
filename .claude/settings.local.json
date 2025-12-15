@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(del \"E:\\Projects\\_kollab itech\\amper-v5\\src\\pages\\Landing\\features.js\")",
+      "mcp__shadcn__get_project_registries",
+      "mcp__shadcn__search_items_in_registries",
+      "mcp__shadcn__view_items_in_registries",
+      "mcp__shadcn__get_item_examples_from_registries",
+      "mcp__shadcn__get_add_command_for_items",
+      "Bash(npx shadcn@latest add:*)",
+      "Bash(del \"E:\\Projects\\_kollab itech\\amper-v5\\src\\pages\\Landing\\components\\UnifiedDemo.jsx\")",
+      "mcp__shadcn__list_items_in_registries",
+      "WebFetch(domain:schedule-template-aceternity.vercel.app)",
+      "mcp__context7__resolve-library-id",
+      "Bash(dir:*)"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "shadcn"
+  ],
+  "disabledMcpjsonServers": [
+    "filesystem",
+    "context7"
+  ]
+}

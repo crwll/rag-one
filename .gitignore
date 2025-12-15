@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# RAG Bot specific
+qdrant_storage/
+bot.log
+*.log
